@@ -1,0 +1,36 @@
+{
+    "site_name": "Kopi enak",
+    "tagline": "Kopi lokal, diseduh dengan tenang.",
+    "hero_title": "Secangkir kopi untuk sore yang lebih pelan",
+    "hero_text": "Kami menyangrai biji kopi dari petani Jawa Barat dan menyajikannya setiap hari.",
+    "hero_button": "Lihat menu",
+    "hero_image": "",
+    "about_title": "Tentang kami",
+    "about_text": "Kopi Senja berdiri sejak 2020. Kami percaya kopi yang baik berawal dari biji yang dipilih dengan teliti.",
+    "services_title": "Menu andalan",
+    "services": [
+        {
+            "name": "Kopi Susu Senja",
+            "desc": "Espresso, susu segar, gula aren.",
+            "price": "Rp 22.000"
+        },
+        {
+            "name": "V60 Single Origin",
+            "desc": "Seduhan manual, rasa buah dan floral.",
+            "price": "Rp 28.000"
+        },
+        {
+            "name": "Roti Bakar Cokelat",
+            "desc": "Roti tebal, cokelat leleh.",
+            "price": "Rp 18.000"
+        }
+    ],
+    "contact_title": "Kontak",
+    "address": "Jl. Contoh No. 12, Jakarta",
+    "phone": "0812-3456-7890",
+    "email": "halo@kopisenja.id",
+    "footer": "© 2026 Kopi Senja. Semua hak dilindungi.",
+    "color_main": "#3b2a20",
+    "color_accent": "#c8553d",
+    "color_bg": "#faf7f2"
+}
